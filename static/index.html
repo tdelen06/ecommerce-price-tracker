@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price Atlas · Commerce intelligence</title><link href="/static/style.css" rel="stylesheet">
+<script src="/static/dashboard.js" defer></script></head>
+<body><header><div class="wrap bar">
+<strong class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path fill="#bff585" d="M1 26 11 4h7L8 26Zm11 0 8-17 4 8-4 9Zm11 0 3-6 3 6Z"/></svg>Price Atlas</strong>
+<nav><button id="overview" class="active">Overview</button><button id="logs">Collection log</button>
+<a href="/docs">API docs ↗</a></nav><small class="tag">● &nbsp; Synthetic data</small></div></header>
+<main class="wrap">
+<div class="bar title"><div><h1 id="heading">Market overview</h1><div id="subtitle"></div></div>
+<div class="exports"><a href="/reports/csv">CSV ↓</a><a class="primary" href="/reports/xlsx">Export Excel ↓</a></div></div>
+<p id="error" role="alert" hidden></p>
+<section id="home">
+<div id="metrics"></div>
+<div class="split">
+<article><div class="bar"><h2>Price history</h2><select aria-label="Time range" id="range"><option value="14">Last 14 days</option><option value="7">Last 7 days</option></select></div>
+<div id="product"></div><div id="chart"></div><div id="legend"></div></article>
+<article><h2>Seller comparison</h2><div class="muted">Latest offers · available first</div><div id="sellers"></div>
+<div id="insight"></div></article></div>
+<article class="table"><div class="bar"><h2>Product watchlist</h2><div class="filters"><input type="search" id="search" aria-label="Search products" placeholder="Search product or SKU"><select id="category" aria-label="Category"><option value="">All categories</option></select></div></div>
+<div class="scroll"><table><thead><tr><th>Product</th><th>Category</th><th>Best price</th><th>Price drops</th><th>Stock</th><th>Availability</th></tr></thead><tbody id="rows"></tbody></table></div></article>
+</section>
+<section id="events" hidden><article class="table"><div class="bar"><h2>Source activity</h2><label><input id="issues" type="checkbox"> Issues only</label></div>
+<div class="scroll"><table><thead><tr><th>Snapshot</th><th>Collected (UTC)</th><th>Source</th><th>Added</th><th>Duplicates</th><th>Rejected</th><th>Result</th></tr></thead><tbody id="activity"></tbody></table></div></article></section>
+<footer>Price Atlas &nbsp; / &nbsp; Independent portfolio demo · All prices in USD</footer>
+</main></body></html>

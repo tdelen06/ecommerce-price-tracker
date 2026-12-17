@@ -1,0 +1,62 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f8;color:#152c33;font:14px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1190px,92%);margin:auto}
+header{background:#102f30;color:white}
+.bar,.brand,nav,.filters,.exports,#legend,.offer{display:flex;align-items:center;gap:14px}
+.bar{justify-content:space-between}
+.brand{font-size:21px;letter-spacing:-.7px;gap:9px}
+nav{margin-right:auto;margin-left:38px;gap:26px}
+button,input,select,a{font:inherit;color:inherit}
+a{text-decoration:none}
+button{border:0;background:none;cursor:pointer;padding:0}
+nav>*{padding:22px 0 19px;border-bottom:3px solid transparent;color:#c3d3d3;font-weight:500}
+nav .active,nav>*:hover{color:white;border-color:#bff585}
+.tag{color:#c7f69e;border:1px solid #456456;padding:5px 12px;border-radius:20px}
+h1,h2,p{margin:0}
+h1{font-size:30px;letter-spacing:-1px}
+h2{font-size:17px;letter-spacing:-.4px}
+.title{margin:27px auto 22px}
+.muted,#subtitle,#product,footer{color:#62737d;font-size:13px;margin-top:4px}
+input,select,.exports a{background:white;border:1px solid #dce3e7;border-radius:8px;padding:8px 11px;font-size:13px}
+select{cursor:pointer}
+.exports a{font-weight:600;padding:10px 16px}
+.exports .primary{background:#116956;color:white;border-color:#116956}
+.exports a:hover{box-shadow:0 2px 6px #102f3033}
+#metrics,.split{display:grid;gap:16px;margin-bottom:18px;grid-template-columns:repeat(4,1fr)}
+article{background:white;border:1px solid #dfe5e8;border-radius:14px;padding:20px 23px;box-shadow:0 2px 4px #15363404;min-width:0}
+#metrics article{padding:16px 20px;display:grid;grid-template-columns:auto 40px;align-items:center;color:#52646d;font-size:13px}
+#metrics strong{font-size:29px;color:#132f36;line-height:1.25;margin-top:4px}
+.icon{grid-row:span 2;background:#def4ed;color:#087b64;padding:10px;border-radius:12px;display:flex}
+#metrics article:nth-child(2) .icon{background:#eeeaff;color:#7156ce}
+#metrics article:nth-child(3) .icon{background:#e8f1ff;color:#3365cc}
+#metrics article:nth-child(4) .icon,.warn{background:#fff1db;color:#95500d}
+.split{grid-template-columns:1.85fr 1fr}
+#chart svg{display:block;width:100%;height:216px;overflow:visible}
+#chart{margin:14px 0 4px}
+#legend{justify-content:center;font-size:12px;gap:22px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.offer{padding:16px 0;border-bottom:1px solid #edf0f2;gap:10px}
+.offer>div:last-child{margin-left:auto;text-align:right}
+.offer small,.offer b{display:block}
+.offer small{color:#687982}
+.offer b{font-size:15px}
+.offer .avatar{font-weight:700;border-radius:10px;padding:9px 12px}
+.offer .down{color:#087857}
+#insight{padding:12px;background:#ecf7f3;color:#126454;border-radius:8px;margin-top:16px;font-size:13px}
+.table{padding:0;overflow:hidden}
+.table .bar{padding:18px 22px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:left}
+th,td{padding:13px 22px;border-top:1px solid #edf0f2;font-size:13px}
+th{color:#64747d;background:#fafbfc;font-weight:600}
+td button{font-weight:600;text-align:left}
+td small{display:block;color:#61747c;font-weight:400}
+#rows tr{cursor:pointer}
+#rows tr:hover,#rows .selected{background:#eff9f6}
+.selected td:first-child{box-shadow:inset 3px 0 #0b9478}
+.ok,.warn{font-size:12px;padding:4px 9px;border-radius:20px}
+.ok{background:#e3f6ed;color:#147351}
+footer{padding:21px 0}
+#error{color:#a62c26;padding-bottom:15px}
+@media(max-width:900px){.split{grid-template-columns:1fr}#metrics{grid-template-columns:1fr 1fr}.tag{display:none}nav{margin-left:auto;margin-right:0}}
+@media(max-width:650px){.bar{flex-wrap:wrap}header .bar{padding-top:12px;gap:0}nav{width:100%;gap:18px}nav>*{padding:13px 0;font-size:13px}.filters{flex-wrap:wrap;gap:6px}input{max-width:160px}#metrics article{padding:12px;display:block}#metrics strong{display:block}.icon{display:none}#metrics{gap:9px}article{padding:16px}#legend{gap:10px}#chart svg{height:185px}.table .bar{padding:15px}.title{margin:16px 0}h1{font-size:26px}}
